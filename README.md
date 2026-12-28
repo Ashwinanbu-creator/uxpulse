@@ -10,14 +10,17 @@ Get the newest version from **[Releases › Latest](../../releases/latest)**, or
 
 | Device | Download | Then |
 |---|---|---|
-| **Mac** (macOS 12+) | [UXPulse-mac.zip](../../releases/latest/download/UXPulse-mac.zip) | Unzip, then right-click **Install UXPulse.command** › Open |
-| **Windows** 10 / 11 | [UXPulse-windows.zip](../../releases/latest/download/UXPulse-windows.zip) | Unzip, then double-click **Install UXPulse.bat** |
-| **Linux** (X11) | [UXPulse-linux.tar.gz](../../releases/latest/download/UXPulse-linux.tar.gz) | Extract, then run `./install-linux.sh` |
-| **Android** 10+ | [UXPulse-android.apk](../../releases/latest/download/UXPulse-android.apk) | Open the file on your phone and allow installing it |
+| **Mac** (Apple Silicon, macOS 12+) | [UXPulse-mac.dmg](../../releases/latest/download/UXPulse-mac.dmg) | Open it and drag **UXPulse** onto **Applications** |
+| **Windows** 10 / 11 | [UXPulse-windows-setup.exe](../../releases/latest/download/UXPulse-windows-setup.exe) | Double-click it to install |
+| **Android** 10+ | [UXPulse-android.apk](../../releases/latest/download/UXPulse-android.apk) | Open it on your phone and allow installing it |
 
 Older versions are under [all releases](../../releases).
 
-The first install downloads the free tools UXPulse needs (a few minutes, once).
+**First time on a Mac:** the app is not from the App Store, so macOS asks before opening it. Open UXPulse
+once, then go to System Settings › Privacy & Security and click **Open Anyway**. UXPulse then asks for the
+camera and for Screen Recording: allow both.
+
+**First time on Windows:** if SmartScreen says "Windows protected your PC", click **More info › Run anyway**.
 
 ## Updates
 
